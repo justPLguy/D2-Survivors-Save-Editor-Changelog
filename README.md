@@ -7,7 +7,7 @@
 ### 👉 [d2s-editor.justplguy.com](https://d2s-editor.justplguy.com/) 👈
 
 [![Open the editor](https://img.shields.io/badge/Open%20the%20editor-EF4444?style=for-the-badge)](https://d2s-editor.justplguy.com/)
-[![Latest release](https://img.shields.io/github/v/release/justPLguy/D2-Survivors-Save-Editor-Changelog?style=for-the-badge&label=latest&color=131115)](https://github.com/justPLguy/D2-Survivors-Save-Editor-Changelog/releases)
+[![Latest version](https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fraw.githubusercontent.com%2FjustPLguy%2FD2-Survivors-Save-Editor-Changelog%2FHEAD%2Fversion.json&query=%24.stable&prefix=v&label=latest&color=131115&style=for-the-badge&cacheSeconds=300)](https://github.com/justPLguy/D2-Survivors-Save-Editor-Changelog/releases)
 
 </div>
 
@@ -18,10 +18,14 @@ Paste your save code, edit your heroes, gear, stash, gold and progress, then pas
 
 The editor generates items **exactly the way the game does**, so what you make stays **legit**.
 
+> ✅ Up to date with game build **2026.1205.3** (editor **v11.19**).
+
 ## Features
 - **Hero:** level, stats, skills and passives, belt and potions, wings and Cain's quests, Golden Bow, progress from Normal up to Terror.
-- **Items:** gear, inventory, charms, the stash (personal and 6 shared tabs), plus a **Create item** page. It makes magic, rare, unique and set items, all 94 runewords and jewels with stat ranges. A multi-threaded search finds the rolls you want.
-- **Temper:** Charsi's forge with the current game rules, including the Hellforge.
+- **🎄 Christmas:** all 12 of Krampus's presents for the tree in camp, and **Krampus's Horns**.
+- **Mercenary:** weapon, armor, helm, plus the new **amulet and two rings**. The **Frost Grump** is supported too.
+- **Items:** gear, inventory, charms, the stash (personal and 6 shared tabs), plus a **Create item** page. It makes magic, rare, unique and set items, all 94 runewords and jewels with stat ranges. Crafted items from Charsi's **Tools of the Trade** are recognized and checked. Essences go to the shared count beside the keys, like in the game. A multi-threaded search finds the rolls you want.
+- **Temper:** Charsi's forge with the current game rules, including the reworked Hellforge (won, failed and try again).
 - **Economy:** gold, Charsi's requirements and Charsi levels.
 - **Tools:** Max your account in one click, a save check that marks every item legit or not legit, an encyclopedia, a save manager and Undo.
 
